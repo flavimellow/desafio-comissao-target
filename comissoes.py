@@ -1,8 +1,12 @@
 import json
 
+<<<<<<< HEAD
 # Carregar vendas a partir do arquivo JSON
 with open("vendas.json", "r", encoding="utf-8") as file:
     dados = json.load(file)
+=======
+dados = { ... seu JSON aqui ... }
+>>>>>>> 6e29a21bea28e87b6dbd5d1014633e03c383f475
 
 def calcular_comissao(valor):
     if valor < 100:
@@ -24,8 +28,3 @@ for venda in dados["vendas"]:
         comissoes[vendedor] = 0
     
     comissoes[vendedor] += comissao
-
-# Exibir resultado final
-print("===== COMISSÕES POR VENDEDOR =====")
-for vendedor, total in comissoes.items():
-    print(f"{vendedor}: R$ {total:.2f}")
